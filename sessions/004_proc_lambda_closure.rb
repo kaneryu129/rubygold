@@ -86,3 +86,4 @@ puts transform_all([1, 2, 3], &square).inspect
 #
 # 答え: Ruby-3
 # lambda は prefix の「その時点の値のコピー」ではなく、同じローカル変数を参照する。
+# aaa
