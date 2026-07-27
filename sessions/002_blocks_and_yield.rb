@@ -75,4 +75,4 @@ end
 
 puts announce { |number| puts 'C'; number * 2 }
 
-結果はACB
+# 結果は A → C → B → 11
